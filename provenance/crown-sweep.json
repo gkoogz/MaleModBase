@@ -1,0 +1,14 @@
+{
+  "inputs": {
+    "baseline\\erect.bin": "2ad5cea731b9f810f40b9557ade0221bc06d1ac3fbd8bed14028a5ac488ecff0",
+    "baseline\\erect-chain.bin": "1b43fca5e668918f274ca6444fe7e1aebbc6ad40cf82e61aa730bd54e18b6837",
+    "crown-sweep\\erect.npy": "b1992fe83b54023b9f2af4ef6f7ddd06fd0083b788ce1add617963cf6f8df94d",
+    "baseline\\flaccid.bin": "6a410bc69dd8002a268c00d3eeec78a74379ac637c78b1c0d6c1fe3f27449d10",
+    "baseline\\flaccid-chain.bin": "00009ab25bd8096fa31d658aefaa7b3b2202b548a1f8811de8b696166d36f857",
+    "crown-sweep\\flaccid.npy": "743619a1068846cbf0590dc7d205952b6e66ed7fb08aeb24d90d018a14bc34b6",
+    "indices.bin": "4fcf730c2c66b022dfba3ee37b409ee07302640520abf2ffb60ee0e03d16589b"
+  },
+  "topology": "canonical-nr/17528",
+  "vertices": 7144,
+  "headerSHA256": "5d1924d11898924ee7f04ef1897c3b181d6b246aa9d59b9377e9cefc7e392727"
+}
